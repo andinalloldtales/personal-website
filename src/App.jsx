@@ -210,7 +210,7 @@ export default function App() {
           <PosterUnderline
             as="a"
             className="covo"
-            href="https://covochat.vercel.app/"
+            href="https://covochat.com/"
             target="_blank"
             rel="noopener noreferrer"
           >
